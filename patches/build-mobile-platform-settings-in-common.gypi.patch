@@ -23,7 +23,7 @@ Co-authored-by: João Matos <joao@tritao.eu>
  1 file changed, 118 insertions(+), 7 deletions(-)
 
 diff --git a/common.gypi b/common.gypi
-index b772d9292f..4e45495850 100644
+index b772d9292f..f171b41eda 100644
 --- a/common.gypi
 +++ b/common.gypi
 @@ -116,7 +116,7 @@
@@ -151,7 +151,7 @@ index b772d9292f..4e45495850 100644
 +            ],
 +          }, {
 +            'xcode_settings': {
-+              'IPHONEOS_DEPLOYMENT_TARGET': '14.0', # -miphoneos-version-min=14.0
++              'IPHONEOS_DEPLOYMENT_TARGET': '17.0', # -miphoneos-version-min=17.0
 +              'WARNING_CFLAGS': [
 +                '-Wall',
 +                '-Wendif-labels',
